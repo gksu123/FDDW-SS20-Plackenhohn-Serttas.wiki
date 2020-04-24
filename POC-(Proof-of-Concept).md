@@ -5,6 +5,7 @@
 Beschreibung | Die Wetter-Infos werden für die gewünschte Stadt angezeigt.
 Exit-Kriterien | Die Wetter-Infos werden angezeigt.
 Fail-Kriterien | Die Daten können von der API nicht empfangen werden. -> Daten werden nicht angezeigt
+Fallback         | Möglichst andere API´s suchen |
 
 
 

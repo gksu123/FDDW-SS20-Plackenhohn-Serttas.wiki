@@ -5,4 +5,5 @@
 
 ### Kommunikationskanal/ System:
 * Alle Familienmitglieder können über diesen Kanal kommunizieren.
-* Können aktuelle Informationen (zu Wetter, Verkehr, ..) erhalten, sofern Sie dies wünschen. 
+* Dem Nutzer werden Informationen zu Wetter, Verkehr, .. etc angezeigt, sofern Sie dies wünschen. 
+* 

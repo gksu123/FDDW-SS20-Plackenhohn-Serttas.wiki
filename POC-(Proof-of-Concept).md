@@ -16,4 +16,4 @@ Fallback         | Möglichst andere API´s suchen |
 Beschreibung | Die Verkehrsnfos werden für die gewünschte Stadt angezeigt.
 Exit-Kriterien | Die Verkehrsinfos werden angezeigt.
 Fail-Kriterien | Die Daten können von der API nicht empfangen werden.
-Fallback | Möglichst andere API suchen oder das Radio einschalten xD
+Fallback | Möglichst andere API suchen oder das Radio einschalten.

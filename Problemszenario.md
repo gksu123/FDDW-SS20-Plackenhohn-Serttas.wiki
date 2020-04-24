@@ -1,5 +1,4 @@
-## Problenszenario für den architekturellen PoC
-# Koordination von Reisegruppen
+## Koordination von Reisegruppen
 
 Nina und Paul gehören einer weit verzweigten Familie an, die jedes Jahr über das Himmelfahrtswochenende einen gemeinsamen Kurzurlaub auf einer Berghütte in den Schweizer Alpen verbringen. Diue Koordination gestaltet sich äusserst schwierig und ist ineffektiv:
 

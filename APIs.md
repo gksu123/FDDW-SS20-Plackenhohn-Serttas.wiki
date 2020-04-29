@@ -28,7 +28,7 @@ ______
 - wie lange braucht man mit dem Auto, dem Bus, der Bahn zum Ziel
 -> anderen Familienmitglieder können die Route ebenfalls verfolgen, sobald einmal benutzt -> Pop-up erscheint
 
-Gib dein Start ein: --> Ziel ist: Schweizer Alpen --> Gib dein Verkehrsmittel ein: --> (Ausgabe): Du brauchst von … bis … mit … derzeit … Stunden/Minuten.
+Gib dein Start ein: --> Ziel ist: Schweizer Alpen --> Gib dein Verkehrsmittel ein: --> (Ausgabe): Du brauchst von … bis Schweizer Alpen mit … derzeit … Stunden/Minuten.
 
 
 **OpenWeatherMap:**

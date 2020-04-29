@@ -36,4 +36,4 @@ Gib dein Start ein: --> Ziel ist: Schweizer Alpen --> Gib dein Verkehrsmittel ei
 -> anderen Familienmitglieder können das Wetter ebenfalls verfolgen, sobald einmal benutzt 
 - fragen, ob man die Wetterinfos haben möchte
 
-Gib dein Start ein: --> Ziel ist: Schweizer Alpen --> Gib dein Verkehrsmittel ein: --> (Ausgabe): Derzeit haben wir in … Grad und in … Grad.
+Gib dein Start ein: --> Ziel ist: Schweizer Alpen --> Gib dein Verkehrsmittel ein: --> (Ausgabe): Derzeit haben wir in … Grad und in den Schweizer Alpen … Grad.

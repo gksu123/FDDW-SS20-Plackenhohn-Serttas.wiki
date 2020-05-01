@@ -4,3 +4,14 @@ Bisher hat jeder selbstständig versucht die Fragen von Kuhn zu beantworten. Heu
 # Stand 30.04.2020
 Heute hatten wir eine Vorlesung in FDDW und konnten uns in den ca. 2 Stunden am Ende noch mal austauschen und weiter an dem Projekt arbeiten. Dabei war Mario eine große Hilfe, da wir mit ihm ebenfalls noch mal über unser Projekt sprechen konnten und dadurch wissen, woran wir noch arbeiten müssen bzw. wo wir Fehler hatte.
 Im Nachhinein haben wir die Anwendungslogik ergänzt, sowie mit dem Codieren weitergemacht. 
+
+# Stand 01.05.2020
+Heute haben wir weiter an dem Projekt gearbeitet und codiert.
+Da wir beim Meilenstein 1 Verständisprobleme hatten, haben wir für den Meilenstein1 die Aufgabe falsch gelöst, indem wir nur durch Abfrage eines Ortes, direkt das Wetter erhalten haben. Deshalb haben wir beim codieren damit begonnen, die Aufgabe zu lösen und haben dies jetzt mit dem Wetter geschafft.
+Wir haben jetzt einen Enduser, der eine Stadt angeben kann und nach belieben die dazugehörigen Wetterdaten anzeigen lassen kann. Die gewählte Stadt wird an den Weather-monitor gesendet, der erhält diese und sendet die Wetterdaten dieser Stadt anhand der OpenWeather Api an den Enduser.
+
+Ebenfalls haben wir es geschafft, dass unser System eine Nachricht an einen gewählten Discordchannel schicken kann. Hierbei haben wir uns dafür entschieden, eine Nachricht direkt an ein Channel und nicht an eine Person privat zu schicken, da wir davon ausgehen, dass die Familienmitglieder, die Discord besitzen zusammen einen Channel haben, um sich dort austauschen zu können.
+
+Wir haben damit angefangen, das gleiche mit einer E-Mail zu machen. Das unser System eine Nachricht an eine E-Mail schicken kann. Da es dort noch ein paar Probleme gab, werden wir da die nächsten 2 Tage weiter dran arbeiten.
+
+Außerdem haben wir damit begonnen, das gleiche wie OpenWeather mit der OpenStreetMap zu machen.

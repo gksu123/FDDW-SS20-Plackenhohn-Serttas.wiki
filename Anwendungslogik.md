@@ -1,6 +1,6 @@
 ### Familienmitglieder/ Nutzer:
 * Müssen das System abonnieren, um Benachrichtungen zu erhalten.
-* Kommunizieren über unterschiedliche Kanäle. (z.B E-mail, Dicord, Whatsapp etc)
+* Kommunizieren über unterschiedliche Kanäle. (z.B E-mail, Discord, Whatsapp etc)
 
 
 ### Kommunikationskanal/ System:

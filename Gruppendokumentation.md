@@ -12,6 +12,10 @@ Wir haben jetzt einen Enduser, der eine Stadt angeben kann und nach belieben die
 
 Ebenfalls haben wir es geschafft, dass unser System eine Nachricht an einen gewählten Discordchannel schicken kann. Hierbei haben wir uns dafür entschieden, eine Nachricht direkt an ein Channel und nicht an eine Person privat zu schicken, da wir davon ausgehen, dass die Familienmitglieder, die Discord besitzen zusammen einen Channel haben, um sich dort austauschen zu können.
 
-Wir haben damit angefangen, das gleiche mit einer E-Mail zu machen. Das unser System eine Nachricht an eine E-Mail schicken kann. Da es dort noch ein paar Probleme gab, werden wir da die nächsten 2 Tage weiter dran arbeiten.
-
 Außerdem haben wir damit begonnen, das gleiche wie OpenWeather mit der OpenStreetMap zu machen.
+
+# Stand 02.05.2020
+Heute haben wir wieder weiter an dem Projekt gearbeitet und codiert.
+Wir haben Discord bei unserem Enduser eingebaut, sodass wenn man die Wetterdaten für eine beliebige Stadt abfragt, dass diese an einen Channel weitergleitet werden. Dabei ist noch das Problem, dass ein User etwas in den Channel tippen muss, bevor die Wetterdaten erscheinen. Da wir das Problem nicht gelöst bekommen haben, haben wir uns an Mario gewendet.
+
+Außerdem sind wir noch dabei, die Verkehrs API einzubauen.

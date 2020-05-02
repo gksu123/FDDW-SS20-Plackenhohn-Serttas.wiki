@@ -6,7 +6,7 @@ Heute hatten wir eine Vorlesung in FDDW und konnten uns in den ca. 2 Stunden am 
 Im Nachhinein haben wir die Anwendungslogik ergänzt, sowie mit dem Codieren weitergemacht. 
 
 # Stand 01.05.2020
-Heute haben wir weiter an dem Projekt gearbeitet und codiert.
+Heute haben wir den ganzen Tag weiter an dem Projekt gearbeitet und codiert.
 Da wir beim Meilenstein 1 Verständisprobleme hatten, haben wir für den Meilenstein1 die Aufgabe falsch gelöst, indem wir nur durch Abfrage eines Ortes, direkt das Wetter erhalten haben. Deshalb haben wir beim codieren damit begonnen, die Aufgabe zu lösen und haben dies jetzt mit dem Wetter geschafft.
 Wir haben jetzt einen Enduser, der eine Stadt angeben kann und nach belieben die dazugehörigen Wetterdaten anzeigen lassen kann. Die gewählte Stadt wird an den Weather-monitor gesendet, der erhält diese und sendet die Wetterdaten dieser Stadt anhand der OpenWeather Api an den Enduser.
 
@@ -15,7 +15,9 @@ Ebenfalls haben wir es geschafft, dass unser System eine Nachricht an einen gew�
 Außerdem haben wir damit begonnen, das gleiche wie OpenWeather mit der OpenStreetMap zu machen.
 
 # Stand 02.05.2020
-Heute haben wir wieder weiter an dem Projekt gearbeitet und codiert.
+Heute haben wir den ganzen Tag wieder weiter an dem Projekt gearbeitet und codiert.
 Wir haben Discord bei unserem Enduser eingebaut, sodass wenn man die Wetterdaten für eine beliebige Stadt abfragt, dass diese an einen Channel weitergleitet werden. Dabei ist noch das Problem, dass ein User etwas in den Channel tippen muss, bevor die Wetterdaten erscheinen. Da wir das Problem nicht gelöst bekommen haben, haben wir uns an Mario gewendet.
 
-Außerdem sind wir noch dabei, die Verkehrs API einzubauen.
+Das gleiche haben wir auch bei unserer Verkehrs API hinbekommen. Das einzige Problem hierbei ist, dass wir die eingegebe Stadt leider nicht in Koordinaten umwandeln können. Wir haben jetzt vorübergehend konstante Koordinaten eingegeben, werden aber als nächstes daran arbeiten die Koordinaten mithilfe einer anderen API zu konvertieren.
+
+# Stand 03.05.2020

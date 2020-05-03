@@ -19,6 +19,11 @@ https://openweathermap.org/api
 - aktuelle Wetter wird häufig basierend auf globalen Modellen und Daten von mehr als 40.000 Wetterstationen aktualisiert
 - kann von jedem genutzt werden
 
+**3. Geocoding API**
+
+**Vorteile**
+- Adresse in geografische Koordinaten umwandeln
+
 
 ### Funktionen der API:
 ______

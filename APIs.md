@@ -21,6 +21,8 @@ https://openweathermap.org/api
 
 **3. Geocoding API**
 
+https://docs.graphhopper.com/#tag/Geocoding-API
+
 **Vorteile**
 - Adresse in geografische Koordinaten umwandeln
 

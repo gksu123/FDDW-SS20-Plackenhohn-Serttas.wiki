@@ -35,7 +35,7 @@ ______
 - wie lange braucht man mit dem Auto, dem Bus, der Bahn zum Ziel
 -> anderen Familienmitglieder können die Route ebenfalls verfolgen, sobald einmal benutzt -> Pop-up erscheint
 
-Gib dein Start ein: --> Ziel ist: Schweizer Alpen --> Gib dein Verkehrsmittel ein: --> (Ausgabe): Du brauchst von … bis Schweizer Alpen mit … derzeit … Stunden/Minuten.
+Gib dein Start ein: --> Gib dein Ziel ein: --> Gib ein Verkehrsmittel ein: --> (Ausgabe): Du brauchst von … bis … mit … derzeit … Stunden/Minuten.
 
 
 **OpenWeatherMap:**
@@ -43,4 +43,4 @@ Gib dein Start ein: --> Ziel ist: Schweizer Alpen --> Gib dein Verkehrsmittel ei
 -> anderen Familienmitglieder können das Wetter ebenfalls verfolgen, sobald einmal benutzt 
 - fragen, ob man die Wetterinfos haben möchte
 
-Gib dein Start ein: --> Ziel ist: Schweizer Alpen --> Gib dein Verkehrsmittel ein: --> (Ausgabe): Derzeit haben wir in … Grad und in den Schweizer Alpen … Grad.
+Gib dein Start ein: --> Gib dein Ziel ein: --> (Ausgabe): Derzeit haben wir in … Grad und in … Grad.

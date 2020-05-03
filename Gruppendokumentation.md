@@ -16,8 +16,14 @@ Außerdem haben wir damit begonnen, das gleiche wie OpenWeather mit der OpenStre
 
 # Stand 02.05.2020
 Heute haben wir den ganzen Tag wieder weiter an dem Projekt gearbeitet und codiert.
-Wir haben Discord bei unserem Enduser eingebaut, sodass wenn man die Wetterdaten für eine beliebige Stadt abfragt, dass diese an einen Channel weitergleitet werden. Dabei ist noch das Problem, dass ein User etwas in den Channel tippen muss, bevor die Wetterdaten erscheinen. Da wir das Problem nicht gelöst bekommen haben, haben wir uns an Mario gewendet.
+Wir haben Discord bei unserem Enduser eingebaut, sodass wenn man die Wetterdaten für eine beliebige Stadt abfragt, dass diese an einen Channel weitergleitet werden. 
 
 Das gleiche haben wir auch bei unserer Verkehrs API hinbekommen. Das einzige Problem hierbei ist, dass wir die eingegebe Stadt leider nicht in Koordinaten umwandeln können. Wir haben jetzt vorübergehend konstante Koordinaten eingegeben, werden aber als nächstes daran arbeiten die Koordinaten mithilfe einer anderen API zu konvertieren.
 
 # Stand 03.05.2020
+Heute haben wir wieder den ganzen Tag am Projekt gearbeitet.
+Zuerst haben wir damit begonnen, noch mal zu versuchen, die Städte in Koordinaten zu bekommen, aber da haben wir leider immer noch Probleme.
+
+Danach haben wir damit weitergemacht, dass immer nur, nach dem sich die Temperatur geändert hat, die Wetterdaten ausgegeben werden sollen. Dies haben wir in einer Test_Version gemacht, was auch geklappt hat. Morgen bauen wir das in unser System ein.
+
+Ebenfalls haben wir heute noch an dem theoretischen Teil gearbeitet und Fragen beantwortet die wir noch nicht hatten und uns die Texte noch mal durchgelesen, um ein besseres Verständis zu erhalten.

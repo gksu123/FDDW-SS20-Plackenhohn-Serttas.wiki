@@ -19,13 +19,19 @@ https://openweathermap.org/api
 - aktuelle Wetter wird häufig basierend auf globalen Modellen und Daten von mehr als 40.000 Wetterstationen aktualisiert
 - kann von jedem genutzt werden
 
-**3. OpenCageDate API*
+**3. OpenCageDate API**
 
 https://opencagedata.com/api
 
 **Vorteile**
 - Adresse in geografische Koordinaten umwandeln(geocoding)
 - OpenStreetMap akzeptiert nur Koordinaten und der Nutzer unseres Systems gibt ein String(Stadt) ein
+
+
+**4. Traffic Incidents API**
+https://developer.tomtom.com/user/me/apps
+
+Key: xUmTbHhNPQxB8OAQg8fTR5ualJEuAfF7 
 
 
 ### Funktionen der API:

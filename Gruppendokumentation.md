@@ -27,3 +27,17 @@ Zuerst haben wir damit begonnen, noch mal zu versuchen, die Städte in Koordinat
 Danach haben wir damit weitergemacht, dass immer nur, nach dem sich die Temperatur geändert hat, die Wetterdaten ausgegeben werden sollen. Dies haben wir in einer Test_Version gemacht, was auch geklappt hat. Morgen bauen wir das in unser System ein.
 
 Ebenfalls haben wir heute noch an dem theoretischen Teil gearbeitet und Fragen beantwortet die wir noch nicht hatten und uns die Texte noch mal durchgelesen, um ein besseres Verständis zu erhalten.
+
+# Stand 07.05.2020
+
+Wir haben uns alternative Traffic Api's angeschaut und uns auf verschiedenen Platformen angemeldet. Dennoch konnten wir nicht das richtige finden und Anwenden.
+Aktuell Nutzen wir immer noch die OpenStreetMap API und lassen uns nur die Zeit und Distanz anzeigen. Anhand der Zeit kann man wenigstens sehen wie lange man für die Stecke von A nach B aktuell braucht.
+Das Problem ist hier wieder, dass wir die Städte nicht wie gewünscht in Koordinaten umwandeln und dem OpenStreetMap übergeben können. Leider geben wir dem API feste Koordinaten an. Nur Fahrzeug können wir Optional übergeben.
+
+Weather-Monitor funktioniert jetzt einwandfrei. Wir geben im Enduser App die aktuelle Temperatur aus. Im Hintergrund steht beim Weather-Monitor nur so lange "wait.." bis sich das Wetter dann wieder ändert. Falls sich die Temperatur ändert übergeben wir den Wert wieder an den Enduser.
+
+Wir können alle unsere Ausgaben in Discord ausgeben, haben dort aber Probleme bei der Eingabe. Wir haben nochmal eine Test Datei erstellt wo wir die Eingabe über Discord versucht haben. Aber auch da, muss der Nutzer die Eingabe zuerst auf dem Terminal machen und dann anschließend auf Discord erneut eingeben.
+
+Wir werden aber die Gelegenheit dazu Nutzen, unser Programm bis zum 10.05. zu erweitern.
+
+# Stand 10.05.2020

@@ -10,5 +10,5 @@ Nina und Paul gehören einer weit verzweigten Familie an, die jedes Jahr über d
 Da Nina und Paul Medieninformatik an verschiedenen Hochschulen studieren, haben Sie sich vorgenommen in einem gemeinsamen Projekt einen “Kommunikationskanal zu konzipieren, der es allen Familienmitgliedern erlaubt über enen Kanal zu kommunizieren und aktuelle Informationen (zu Wetter, Verkehr, ..) zu erhalten, sofern Sie dies wünschen. Nina und Paul möchten dieses Projekt in einer ersten Version in Github entwickeln und dabei auch eine Cousine, die noch Schülerin ist beteiligen. Später möchten Sie es zu einem Open Source GitHub Projekt machen und versuchen eine Communityy zu etablieren, die ein System entwickelt, das einen über das spezielle Familienszenarion hinaus generell die Koordination von “inhomogenen” Gruppen (Vereine, Klassentreffen, …) ermöglicht. Nina und Paul wollen neben dem Spaß an dieser Arbeit durch dieses Projekt auch ein “Vorzeigeprojekt” für spätere Bewerbungen erreichen.
 
 
-### Problemraum:
+## Problemraum:
 ![Problemraum](https://user-images.githubusercontent.com/56268580/81315725-f5167e00-908a-11ea-9ac7-2741b4d889a5.jpg)

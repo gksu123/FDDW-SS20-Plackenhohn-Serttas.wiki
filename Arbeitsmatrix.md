@@ -1,5 +1,6 @@
 # Prozentsatz 
 _Kim_ : 50%
+
 _Eda_ : 50%
 
 Wir haben die Abgabe über Zoom gemeinsam gemacht. 

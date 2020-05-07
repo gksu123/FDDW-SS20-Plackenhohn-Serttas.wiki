@@ -1,4 +1,4 @@
-# Prozentsatz 
+**Prozentsatz** 
 _Kim_ : 50%
 
 _Eda_ : 50%

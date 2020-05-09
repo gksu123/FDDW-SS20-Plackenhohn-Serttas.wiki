@@ -40,4 +40,17 @@ Wir können alle unsere Ausgaben in Discord ausgeben, haben dort aber Probleme b
 
 Wir werden aber die Gelegenheit dazu Nutzen, unser Programm bis zum 10.05. zu erweitern.
 
-# Stand 10.05.2020
+# Stand 08.05.2020
+
+Wir haben uns noch mal mit dem Thema Discord beschäftigt und versucht dies zu löse. Da wir da noch ein paar Probleme hatten, haben wir uns an Mario gerichtet und mit ihm ausgemacht, dass wir uns am 09.05.2020 mit ihm im Zoom zu treffen.
+
+Da unsere Architektur noch nicht ganz richtig war, haben wir uns noch mal an die Architektur gesetzt und diese verbessert. 
+
+
+# Stand 09.05.2020
+
+Heute haben wir uns mit Mario im Zoom getroffen, wobei er uns mit Discord geholfen hat.
+Jetzt können wir über Discord Städte eingeben und Wetter, sowie Traffic-Daten erhalten, ohne das wir eine zusätzliche Eingabe über das System machen müssen.
+
+Ebenfalls haben wir Mario unsere Architektur gezeigt und er hat uns Tipps gegeben, was wir noch besser machen können. 
+Dies haben wir auch gemacht.

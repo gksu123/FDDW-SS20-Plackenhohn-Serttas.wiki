@@ -42,7 +42,7 @@ Wir werden aber die Gelegenheit dazu Nutzen, unser Programm bis zum 10.05. zu er
 
 # Stand 08.05.2020
 
-Wir haben uns noch mal mit dem Thema Discord beschäftigt und versucht dies zu löse. Da wir da noch ein paar Probleme hatten, haben wir uns an Mario gerichtet und mit ihm ausgemacht, dass wir uns am 09.05.2020 mit ihm im Zoom zu treffen.
+Wir haben uns noch mal mit dem Thema Discord beschäftigt und versucht dies zu lösen. Da wir da noch ein paar Probleme hatten, haben wir uns an Mario gerichtet und mit ihm ausgemacht, dass wir uns dann nochmal am 09.05.2020 mit ihm im Zoom treffen.
 
 Da unsere Architektur noch nicht ganz richtig war, haben wir uns noch mal an die Architektur gesetzt und diese verbessert. 
 
@@ -50,7 +50,5 @@ Da unsere Architektur noch nicht ganz richtig war, haben wir uns noch mal an die
 # Stand 09.05.2020
 
 Heute haben wir uns mit Mario im Zoom getroffen, wobei er uns mit Discord geholfen hat.
-Jetzt können wir über Discord Städte eingeben und Wetter, sowie Traffic-Daten erhalten, ohne das wir eine zusätzliche Eingabe über das System machen müssen.
+Jetzt können wir über Discord alle Daten eingeben um Wetter, sowie Traffic-Daten zu erhalten und all dies ohne die zusätzliche Eingabe über den Terminal.
 
-Ebenfalls haben wir Mario unsere Architektur gezeigt und er hat uns Tipps gegeben, was wir noch besser machen können. 
-Dies haben wir auch gemacht.

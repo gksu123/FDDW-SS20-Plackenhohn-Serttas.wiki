@@ -50,5 +50,5 @@ Da unsere Architektur noch nicht ganz richtig war, haben wir uns noch mal an die
 # Stand 09.05.2020
 
 Heute haben wir uns mit Mario im Zoom getroffen, wobei er uns mit Discord geholfen hat.
-Jetzt können wir über Discord alle Daten eingeben um Wetter, sowie Traffic-Daten zu erhalten und all dies ohne die zusätzliche Eingabe über den Terminal.
+Jetzt können wir über Discord alle Daten eingeben um Wetter, sowie Traffic-Daten zu erhalten und all dies ohne die zusätzliche Eingabe über das Terminal.
 
